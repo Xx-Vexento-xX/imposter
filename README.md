@@ -35,7 +35,7 @@ A social deduction card game where players figure out who the imposter (and trol
 
 ### Local Development
 ```bash
-git clone https://github.com/DaEpickid540/imposter.git
+git clone https://github.com/Xx-Vexento-xX/imposter.git
 cd imposter
 # Open index.html in a browser or use a local server
 python3 -m http.server 8000
@@ -127,6 +127,6 @@ Not specified in repo. Check with the author.
 
 ## Questions?
 
-Open an issue or reach out to [@DaEpickid540](https://github.com/DaEpickid540).
+Open an issue or reach out to [@Xx-Vexento-xX](https://github.com/Xx-Vexento-xX).
 
 Enjoy finding imposters! 🎭

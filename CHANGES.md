@@ -55,4 +55,4 @@
 ### Deployment
 - Firebase Hosting: `firebase deploy --project imposter-web-game`
 - Live URL: https://imposter-web-game.web.app
-- GitHub: https://github.com/DaEpickid540/imposter
+- GitHub: https://github.com/Xx-Vexento-xX/imposter
